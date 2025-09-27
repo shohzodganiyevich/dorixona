@@ -1,0 +1,341 @@
+{
+	"info": {
+		"_postman_id": "91547212-c6f7-42ac-8e93-a817139ef447",
+		"name": "Dorixona",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "46841540",
+		"_collection_link": "https://shohzodmardonov.postman.co/workspace/Shohzod-Mardonov's-Workspace~4a52eaec-bfbd-4dae-8e0e-896cddfe891c/collection/46841540-91547212-c6f7-42ac-8e93-a817139ef447?action=share&source=collection_link&creator=46841540"
+	},
+	"item": [
+		{
+			"name": "Region",
+			"item": [
+				{
+					"name": "createRegion",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Samarqand\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/region",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"region"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getAllRegion",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Uchtepa\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/region",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"region"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getOneByIdRegion",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Uchtepa\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/region/2",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"region",
+								"2"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getOneByNameRegion",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Uchtepa\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/region/name/Uchtepa",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"region",
+								"name",
+								"Uchtepa"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateRegion",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Yakkasaroy\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/region/3",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"region",
+								"3"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteRegion",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Yakkasaroy\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/region/1",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"region",
+								"1"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "District",
+			"item": [
+				{
+					"name": "createDisctrict",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Ulug'bek\",\r\n    \"regionId\": 5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/district",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"district"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getAlldistrict",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Uchtepa\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/district",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"district"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "getOneByIdDistrict",
+					"protocolProfileBehavior": {
+						"disableBodyPruning": true
+					},
+					"request": {
+						"method": "GET",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Uchtepa\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/district/15",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"district",
+								"15"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "updateDistrict",
+					"request": {
+						"method": "PATCH",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Samarqand\",\r\n    \"regionId\":5\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/district/4",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"district",
+								"4"
+							]
+						}
+					},
+					"response": []
+				},
+				{
+					"name": "deleteDistrict",
+					"request": {
+						"method": "DELETE",
+						"header": [],
+						"body": {
+							"mode": "raw",
+							"raw": "{\r\n    \"name\": \"Yakkasaroy\"\r\n}",
+							"options": {
+								"raw": {
+									"language": "json"
+								}
+							}
+						},
+						"url": {
+							"raw": "localhost:3000/district/2",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"district",
+								"2"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
