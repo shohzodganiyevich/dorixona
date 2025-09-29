@@ -5,6 +5,8 @@ import { RegionModule } from './region/region.module';
 import { DistrictModule } from './district/district.module';
 import { MedicineTypeModule } from './medicine-type/medicine-type.module';
 import { MedicineModule } from './medicine/medicine.module';
+import { PharmacieModule } from './pharmacie/pharmacie.module';
+import { StockModule } from './stock/stock.module';
 
 @Module({
   imports: [
@@ -23,6 +25,8 @@ import { MedicineModule } from './medicine/medicine.module';
     DistrictModule,
     MedicineTypeModule,
     MedicineModule,
+    PharmacieModule,
+    StockModule,
   ],
   controllers: [],
   providers: [],

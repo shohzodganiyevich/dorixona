@@ -3,10 +3,12 @@ import {
   Column,
   DataType,
   ForeignKey,
+  HasMany,
   Model,
   Table,
 } from "sequelize-typescript";
 import { MedicineType } from "../../medicine-type/models/medicine-type.model";
+import { Stock } from "../../stock/models/stock.model";
 
 interface IMedicineCreationAttr {
   name: string;
@@ -65,4 +67,7 @@ export class Medicine extends Model<Medicine, IMedicineCreationAttr> {
 
   @BelongsTo(() => MedicineType)
   medicineType: MedicineType;
+
+  @HasMany(()=>Stock)
+  stocks:Stock[]
 }

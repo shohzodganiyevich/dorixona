@@ -9,6 +9,7 @@ import {
   Table,
 } from "sequelize-typescript";
 import { District } from "../../district/models/district.model";
+import { Pharmacie } from "../../pharmacie/models/pharmacie.model";
 
 interface IRegionCreationAttr {
   name: string;
@@ -31,4 +32,7 @@ export class Region extends Model<Region, IRegionCreationAttr> {
 
   @HasMany(() => District)
   districts: District[];
+
+  @HasMany(() => Pharmacie)
+  pharmacies: Pharmacie[];
 }

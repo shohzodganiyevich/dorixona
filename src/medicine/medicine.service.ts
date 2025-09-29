@@ -1,15 +1,23 @@
-import { Injectable } from "@nestjs/common";
+import { Injectable, NotFoundException } from "@nestjs/common";
 import { CreateMedicineDto } from "./dto/create-medicine.dto";
 import { UpdateMedicineDto } from "./dto/update-medicine.dto";
 import { InjectModel } from "@nestjs/sequelize";
 import { Medicine } from "./models/medicine.model";
+import { MedicineType } from "../medicine-type/models/medicine-type.model";
 
 @Injectable()
 export class MedicineService {
   constructor(
-    @InjectModel(Medicine) private readonly medicineModel: typeof Medicine
+    @InjectModel(Medicine) private readonly medicineModel: typeof Medicine,
+    @InjectModel(MedicineType)
+    private readonly medicineTypeModel: typeof MedicineType
   ) {}
-  create(createMedicineDto: CreateMedicineDto) {
+  async create(createMedicineDto: CreateMedicineDto) {
+    const { medicineTypeId } = createMedicineDto;
+    const medicineType = await this.medicineTypeModel.findByPk(medicineTypeId);
+    if (!medicineType) {
+      throw new NotFoundException("Bunday medicine type mavjud emas!");
+    }
     return this.medicineModel.create(createMedicineDto);
   }
 

@@ -1,4 +1,4 @@
-import { Injectable } from "@nestjs/common";
+import { Injectable, NotFoundException } from "@nestjs/common";
 import { CreateRegionDto } from "./dto/create-region.dto";
 import { UpdateRegionDto } from "./dto/update-region.dto";
 import { InjectModel } from "@nestjs/sequelize";
@@ -19,9 +19,14 @@ export class RegionService {
     return this.regionModel.findAll({ include: { all: true } });
   }
 
-  findOneById(id: number): Promise<Region | null> {
-    return this.regionModel.findByPk(id);
+  async findOneById(id: number): Promise<Region | null> {
+    const region = await this.regionModel.findByPk(id);
+    if (!region) {
+      throw new NotFoundException("Bunday region mavjud emas!");
+    }
+    return region;
   }
+
   findOneByName(name: string): Promise<Region | null> {
     return this.regionModel.findOne({ where: { name } });
   }
